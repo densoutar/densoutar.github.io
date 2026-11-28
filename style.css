@@ -2,8 +2,13 @@ body {
   background-color: #fdfdfd;
   /* font-family: ; */
   /* margin:; */
-  font-size: min(8.8729016787vw, 74px);
+  font-size: min(8.5vw, 72px);
   color: #182c85;
+}
+
+@font-face { 
+  font-family: DarumadropOne-Regular; 
+  src: url("../DarumadropOne-Regular.ttf") format('truetype'); 
 }
 
 .viewport-center {
