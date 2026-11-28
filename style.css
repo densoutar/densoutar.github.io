@@ -6,7 +6,7 @@
 body {
   background-color: #fdfdfd;
   font-family: "Darumadrop One", sans-serif; 
-  margin: 0; 
+  /* margin: 0; */
   font-size: min(8.5vw, 72px);
   color: #182c85;
 }
@@ -14,7 +14,7 @@ body {
 .viewport-center {
   display: grid;
   place-items: center;      /* Centres both vertically and horizontally */
-  min-height: 100 dvh;      /* Uses full dynamic viewport height */
-  padding: 1.5 rem;         /* Prevents text from touching mobile screen edges */
+  min-height: 100dvh;      /* Uses full dynamic viewport height */
+  padding: 1.5rem;         /* Prevents text from touching mobile screen edges */
   text-align: center;       /* Centers multi-line wrapped text */
 }
