@@ -1,0 +1,15 @@
+body {
+  background-color: #fdfdfd;
+  /* font-family: ; */
+  /* margin:; */
+  font-size: min(8.8729016787vw, 74px);
+  color: #182c85;
+}
+
+.viewport-center {
+  display: grid;
+  place-items: center;      /* Centres both vertically and horizontally */
+  min-height: 100 dvh;      /* Uses full dynamic viewport height */
+  padding: 1.5 rem;         /* Prevents text from touching mobile screen edges */
+  text-align: center;       /* Centers multi-line wrapped text */
+}
